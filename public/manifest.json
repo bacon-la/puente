@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "Puente — Juego de Español",
+  "short_name": "Puente",
+  "description": "Juego de fiesta de español latinoamericano en pareja y en grupo, listo para jugar sin conexión.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1E2C29",
+  "theme_color": "#1E2C29",
+  "lang": "es-419",
+  "categories": ["games", "education"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

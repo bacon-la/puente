@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1E2C29"/>
+  <circle cx="256" cy="256" r="196" fill="#263834"/>
+  <!-- Minimalist desert horizon arc -->
+  <path d="M116 376C160 356 208 348 256 348C304 348 352 356 396 376" stroke="#4F7068" stroke-width="14" stroke-linecap="round"/>
+  <!-- Minimalist Saguaro silhouette -->
+  <path d="M256 128V358" stroke="#E8EEEC" stroke-width="44" stroke-linecap="round"/>
+  <path d="M256 266H202C184 266 172 254 172 236V194" stroke="#E8EEEC" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 232H310C328 232 340 220 340 202V168" stroke="#E8EEEC" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Subtle architectural rib accent -->
+  <path d="M256 146V334" stroke="#4F7068" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+</svg>
